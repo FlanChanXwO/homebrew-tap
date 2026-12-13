@@ -1,26 +1,26 @@
 class JavdbCli < Formula
   desc "Unofficial JavDB app API command-line client"
   homepage "https://github.com/FlanChanXwO/javdb-cli"
-  version "0.8.6"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/FlanChanXwO/javdb-cli/releases/download/v0.8.6/javdb-cli_0.8.6_darwin_arm64.tar.gz"
-      sha256 "0fa072aaba0f7eaa3bc711d2a9f22551e4b224bc9f26ebfeb21a864fbd2877ec"
+      url "https://github.com/FlanChanXwO/javdb-cli/releases/download/v0.9.0/javdb-cli_0.9.0_darwin_arm64.tar.gz"
+      sha256 "ce86c85311e987f4c2270111cdba224b9f6ca1ebf210d407a7abb52478e1e675"
     else
-      url "https://github.com/FlanChanXwO/javdb-cli/releases/download/v0.8.6/javdb-cli_0.8.6_darwin_amd64.tar.gz"
-      sha256 "d6e6af461434766a768bea76baf7f0243c0980d3a37ac24d93458698ad4cf8d4"
+      url "https://github.com/FlanChanXwO/javdb-cli/releases/download/v0.9.0/javdb-cli_0.9.0_darwin_amd64.tar.gz"
+      sha256 "8b00327134c10ddb6a995572f798039fa5631618cd68fcf2d82bc6ae512da681"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/FlanChanXwO/javdb-cli/releases/download/v0.8.6/javdb-cli_0.8.6_linux_arm64.tar.gz"
-      sha256 "66ecab23781c31b79b39c3e742149a1efc6226f41f36817049af73f5f997fe2c"
+      url "https://github.com/FlanChanXwO/javdb-cli/releases/download/v0.9.0/javdb-cli_0.9.0_linux_arm64.tar.gz"
+      sha256 "ffd86e9f89266369201288c42a7231e1bf55fe421f0598f41422bbd8fea9aba8"
     else
-      url "https://github.com/FlanChanXwO/javdb-cli/releases/download/v0.8.6/javdb-cli_0.8.6_linux_amd64.tar.gz"
-      sha256 "96ee8bc6400f6e2b663655f890303bdda69dba2bfbcf241110c46f363792c19d"
+      url "https://github.com/FlanChanXwO/javdb-cli/releases/download/v0.9.0/javdb-cli_0.9.0_linux_amd64.tar.gz"
+      sha256 "c76d3c92d59acc859248994eabf5d5bcae45dc4665738569db73e86524539668"
     end
   end
 
